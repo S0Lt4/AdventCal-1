@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advent Calendar</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="snow-container">
+  {% for i in range(50) %}
+    <span class="dot" style="
+      --t: {{ range(0,100)|random / 100 }};
+      --l: {{ range(0,100)|random / 100 }};
+    "></span>
+  {% endfor %}
+
+</div>
+
+<div class="calendar-wrapper">
+  <div class="small-box" style="background-color: #2c2c2c;"><h1>01</h1></div>
+
+  <div class="wide-box" style="background-color: #992500"><img class="cookie" src="/static/img/cookie.png" alt="Cookie"> ,<h3>02</h3> </div>
+  <div class="small-box" style="background-color: #abbc8b"><h2>03</h2></div>
+  <div class="small-box" style="background-color: #e0e0e0 "><h2>04</h2></div>
+  <div class="wide-box" style="background-color: #2c2c2c" ><img class="hat" src="/static/img/hat.png" alt="hat"><h3>05</h3></div>
+  <div class="small-box" style="background-color:#abbc8b" :><h2>06</h2></div>
+
+  <div class="high-box" style="background-color: #e0e0e0 "><img class="tree" src="/static/img/tree.png" alt="tree"><p class="n10">07</p></div>
+  <div class="wide-box" style="background-color: #2c2c2c" ><img class="candy" src="/static/img/candy.png" alt="candy"><h3>08</h3></div>
+  <div class="small-box" style="background-color: #e0e0e0" ><h2>09</h2></div>
+  <div class="small-box" style="background-color: #2c2c2c"><h1>10</h1></div>
+  <div class="high-box" style="background-color: #992500"><img class="snowman" src="/static/img/snowman.png" alt="snowman"><p class="n9">11</p></div>
+  <div class="small-box" style="background-color: #e0e0e0 "><h2>12</h2></div>
+  <div class="high-box" style="background-color: #2c2c2c"><img class="nutcracker" src="/static/img/nutcracker.png" alt="nutcracker"><p class="n9">13</p></div>
+  
+<div class="calendar-wrapper1">
+  <div class="small-box1" style="background-color: #992500"><h1>14</h1></div>
+  <div class="small-box1" style="background-color: #abbc8b"><h2>15</h2></div>
+  <div class="high-box1" style="background-color: #992500"><img class="bell" src="/static/img/bell.png" alt="bell"><p class="n8">16</p></div>
+  <div class="small-box-spec" style="background-color: #e0e0e0"><h2>17</h2></div>
+  <div class="high-box-spec" style="background-color: #2c2c2c"><img class="sock" src="/static/img/sock2.png" alt="sock"><p class="n7">18</p></div>
+</div>
+
+<div class="calendar-wrapper2">
+  <div class="small-box2" style="background-color: #2c2c2c"><h1>19</h1></div>
+  <div class="wide-box2" style="background-color: #e0e0e0 "><img class="cat" src="/static/img/christmascat.png" alt="cat"><h4>20</h4></div>
+  <div class="wide-box-spec" style="background-color: #2c2c2c"><img class="gift" src="/static/img/gifts.png" alt="gift"><h5>21</h5></div>
+  <div class="small-box-spec2" style="background-color: #abbc8b"><h2>22</h2></div>
+</div>
+
+
+
+</div>
+   
+</body>
+</html>
